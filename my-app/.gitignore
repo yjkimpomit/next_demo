@@ -42,3 +42,4 @@ next-env.d.ts
 
 #fonts
 src/fonts/*
+!src/fonts/.gitkeep
